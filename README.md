@@ -11,3 +11,6 @@ double-quote toggles the quoted flag wherever it stands; a doubled
 double-quote inside quotes is one literal quote. The field count of a
 line is one more than its commas outside quotes, so an empty line has
 one field.
+
+Run: `python3 main.py` reads the single `/input/<id>.in` file and
+writes one decimal count per line to `/output/<id>.out`.

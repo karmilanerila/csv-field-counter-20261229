@@ -13,6 +13,7 @@ def count_fields(line):
     if b'"' not in line:
         return line.count(b",") + 1
     total = 1
+    # Even pieces stand outside quotes; odd pieces are quoted text.
     for piece in line.split(b'"')[::2]:
         total += piece.count(b",")
     return total
